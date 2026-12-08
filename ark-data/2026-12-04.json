@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-08T02:27:24",
+  "funds": {
+    "ARKK": {
+      "name": "颠覆式创新",
+      "aum": 5364723648,
+      "aum_prev": 5666955781,
+      "daum_pct": -5.33,
+      "ret_pct": 3.58,
+      "pnl": 203031941,
+      "flow": -505264074,
+      "prev_date": "2026-11-27",
+      "quarter_date": "2026-09-04",
+      "top": [
+        {
+          "ticker": "TSLA",
+          "label": "特斯拉",
+          "weight": 13.0,
+          "d_week": -0.14,
+          "d_quarter": 3.87
+        },
+        {
+          "ticker": "SPCX",
+          "label": "SPCX",
+          "weight": 8.72,
+          "d_week": -0.43,
+          "d_quarter": 2.46
+        },
+        {
+          "ticker": "TEM",
+          "label": "TEM",
+          "weight": 5.42,
+          "d_week": 0.43,
+          "d_quarter": 0.22
+        },
+        {
+          "ticker": "",
+          "label": "OpenAI",
+          "weight": 4.71,
+          "d_week": 0.26,
+          "d_quarter": 2.1
+        },
+        {
+          "ticker": "",
+          "label": "Anthropic",
+          "weight": 3.73,
+          "d_week": 1.08,
+          "d_quarter": 3.73
+        },
+        {
+          "ticker": "CRCL",
+          "label": "CRCL",
+          "weight": 3.42,
+          "d_week": -0.26,
+          "d_quarter": -2.62
+        },
+        {
+          "ticker": "TWST",
+          "label": "TWST",
+          "weight": 3.3,
+          "d_week": -0.11,
+          "d_quarter": 0.17
+        },
+        {
+          "ticker": "SHOP",
+          "label": "SHOP",
+          "weight": 3.23,
+          "d_week": -0.2,
+          "d_quarter": -0.15
+        },
+        {
+          "ticker": "COIN",
+          "label": "COIN",
+          "weight": 2.97,
+          "d_week": -0.41,
+          "d_quarter": -1.64
+        },
+        {
+          "ticker": "XYZ",
+          "label": "XYZ",
+          "weight": 2.77,
+          "d_week": -0.13,
+          "d_quarter": 0.26
+        }
+      ],
+      "week_trades": {
+        "buys": [
+          {
+            "ticker": "CRCL",
+            "label": "CRCL",
+            "pct": 0.198,
+            "shares": 254688
+          },
+          {
+            "ticker": "COIN",
+            "label": "COIN",
+            "pct": 0.197,
+            "shares": 119804
+          },
+          {
+            "ticker": "BEAM",
+            "label": "BEAM",
+            "pct": 0.026,
+            "shares": 61309
+          },
+          {
+            "ticker": "CRSP",
+            "label": "CRSP",
+            "pct": 0.01,
+            "shares": 13097
+          },
+          {
+            "ticker": "TWST",
+            "label": "TWST",
+            "pct": 0.01,
+            "shares": 4847
+          }
+        ],
+        "sells": [
+          {
+            "ticker": "NET",
+            "label": "NET",
+            "pct": -0.36,
+            "shares": -56336
+          },
+          {
+            "ticker": "ILMN",
+            "label": "ILMN",
+            "pct": -0.147,
+            "shares": -39985
+          },
+          {
+            "ticker": "PLTR",
+            "label": "PLTR",
+            "pct": -0.117,
+            "shares": -37818
+          },
+          {
+            "ticker": "AMZN",
+            "label": "亚马逊",
+            "pct": -0.067,
+            "shares": -15382
+          },
+          {
+            "ticker": "SHOP",
+            "label": "SHOP",
+            "pct": -0.067,
+            "shares": -27642
+          }
+        ]
+      }
+    },
+    "ARKG": {
+      "name": "基因革命",
+      "aum": 1766377555,
+      "aum_prev": 1615825684,
+      "daum_pct": 9.32,
+      "ret_pct": 8.54,
+      "pnl": 138035360,
+      "flow": 12516510,
+      "prev_date": "2026-11-27",
+      "quarter_date": "2026-09-04",
+      "top": [
+        {
+          "ticker": "TEM",
+          "label": "TEM",
+          "weight": 8.42,
+          "d_week": 0.3,
+          "d_quarter": 0.31
+        },
+        {
+          "ticker": "TWST",
+          "label": "TWST",
+          "weight": 7.67,
+          "d_week": -0.66,
+          "d_quarter": -0.36
+        },
+        {
+          "ticker": "TXG",
+          "label": "TXG",
+          "weight": 7.4,
+          "d_week": -0.08,
+          "d_quarter": -2.06
+        },
+        {
+          "ticker": "ABSI",
+          "label": "ABSI",
+          "weight": 5.89,
+          "d_week": 0.4,
+          "d_quarter": 1.12
+        },
+        {
+          "ticker": "CRSP",
+          "label": "CRSP",
+          "weight": 5.6,
+          "d_week": 0.02,
+          "d_quarter": -0.38
+        },
+        {
+          "ticker": "GH",
+          "label": "GH",
+          "weight": 4.9,
+          "d_week": -0.16,
+          "d_quarter": 0.57
+        },
+        {
+          "ticker": "LLY",
+          "label": "LLY",
+          "weight": 4.37,
+          "d_week": -0.28,
+          "d_quarter": 0.53
+        },
+        {
+          "ticker": "ILMN",
+          "label": "ILMN",
+          "weight": 4.34,
+          "d_week": -0.26,
+          "d_quarter": 0.21
+        },
+        {
+          "ticker": "NTRA",
+          "label": "NTRA",
+          "weight": 4.26,
+          "d_week": -0.34,
+          "d_quarter": 0.12
+        },
+        {
+          "ticker": "BEAM",
+          "label": "BEAM",
+          "weight": 4.09,
+          "d_week": 0.25,
+          "d_quarter": 0.5
+        }
+      ],
+      "week_trades": {
+        "buys": [
+          {
+            "ticker": "ARCT",
+            "label": "ARCT",
+            "pct": 0.017,
+            "shares": 31288
+          },
+          {
+            "ticker": "BEAM",
+            "label": "BEAM",
+            "pct": 0.012,
+            "shares": 7936
+          }
+        ],
+        "sells": []
+      }
+    },
+    "ARKQ": {
+      "name": "自动化与机器人",
+      "aum": 1567517651,
+      "aum_prev": 1534085693,
+      "daum_pct": 2.18,
+      "ret_pct": 2.65,
+      "pnl": 40604545,
+      "flow": -7172587,
+      "prev_date": "2026-11-27",
+      "quarter_date": "2026-09-04",
+      "top": [
+        {
+          "ticker": "TSLA",
+          "label": "特斯拉",
+          "weight": 14.4,
+          "d_week": 0.02,
+          "d_quarter": 3.96
+        },
+        {
+          "ticker": "SPCX",
+          "label": "SPCX",
+          "weight": 9.86,
+          "d_week": -0.37,
+          "d_quarter": 1.71
+        },
+        {
+          "ticker": "KTOS",
+          "label": "KTOS",
+          "weight": 4.83,
+          "d_week": -0.05,
+          "d_quarter": -0.77
+        },
+        {
+          "ticker": "RKLB",
+          "label": "RKLB",
+          "weight": 4.59,
+          "d_week": 0.31,
+          "d_quarter": 4.59
+        },
+        {
+          "ticker": "NVDA",
+          "label": "英伟达",
+          "weight": 4.25,
+          "d_week": -0.47,
+          "d_quarter": -0.92
+        },
+        {
+          "ticker": "GOOG",
+          "label": "谷歌",
+          "weight": 4.07,
+          "d_week": 0.03,
+          "d_quarter": -0.49
+        },
+        {
+          "ticker": "PLTR",
+          "label": "PLTR",
+          "weight": 4.03,
+          "d_week": 0.03,
+          "d_quarter": -0.49
+        },
+        {
+          "ticker": "AMZN",
+          "label": "亚马逊",
+          "weight": 3.87,
+          "d_week": -0.1,
+          "d_quarter": 0.3
+        },
+        {
+          "ticker": "LHX",
+          "label": "LHX",
+          "weight": 3.63,
+          "d_week": -0.04,
+          "d_quarter": 0.73
+        },
+        {
+          "ticker": "TER",
+          "label": "泰瑞达",
+          "weight": 3.42,
+          "d_week": 0.11,
+          "d_quarter": -2.64
+        }
+      ],
+      "week_trades": {
+        "buys": [],
+        "sells": []
+      }
+    }
+  }
+}
